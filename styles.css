@@ -1,0 +1,225 @@
+header {
+    text-align: center;
+}
+
+footer {
+    background-color: #81ce97;
+    text-align: center;
+    padding: 10px;
+    border-style: groove;
+}
+
+.backgroundheader{
+    background-image: url(/BGfadepic.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 180px;
+    width: 100%;
+}
+
+body{
+    background: rgb(231, 225, 214);
+}
+
+img {
+    padding-top: 5px;
+    padding-bottom:5px;
+}
+
+
+
+.navbar{
+    display: block;
+}
+
+.navbar ul {
+    display: flex;
+    padding: 0;
+    margin: auto;
+    list-style-type: none;
+    overflow: auto;
+    justify-content: center;
+    background-color: #81ce97;
+    border-style:groove;
+
+}
+
+.navbar li a {
+    display: block;
+    padding: 15px 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.navbar li a:hover {
+    background-color: #d26f6f;
+
+}
+
+@media (min-width: 700px) {
+    .navbar{
+        max-height: none;
+        width: fit-content;
+        top: 0;
+        position: relative;
+        float: right;
+        background-color: transparent;
+    }
+    .navbar li{
+        float: left;
+    }
+
+    .hamburger{
+        display: none;
+    }
+}
+
+.hamburger{
+    float: right;
+    cursor: pointer;
+    padding: 20px 20px;
+}
+
+.hamburgerline{
+    background: rgb(0, 0, 0);
+    display: block;
+    height: 2px;
+    width: 20px;
+    position: fixed;
+}
+
+.hamburgerline::before,
+.hamburgerline::after{
+    background: rgb(0, 0, 0);
+    content: '';
+    display: flex;
+    height: 100%;
+    position: absolute;
+    transition: all .5s ease-out;
+    width: 100%;
+}
+
+.hamburgerline::before{
+    top: 5px;
+}
+.hamburgerline::after{
+    top: -5px;
+}
+
+.sidebar {
+    display: none;
+}
+
+.sidebar:checked ~ nav{
+    max-height: 100%;
+}
+.sidebar:checked ~ .hamburger .hamburgerline {
+    background: transparent;
+}
+.sidebar:checked ~ .hamburger .hamburgerline::before {
+    transform: rotate(-45deg);
+    top: 0;
+}
+.sidebar:checked ~ .hamburger .hamburgerline::after {
+    transform: rotate(45deg);
+    top: 0;
+}
+
+body:has(.sidebar:checked) {
+  overflow: hidden;
+}
+
+
+
+
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+h4 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: -10px;
+    font-style: italic;
+}
+
+h5 {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: lighter;
+    font-style: italic;
+    font-size: small;
+}
+
+h6 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: -10px;
+    font-weight: lighter;
+}
+
+@media screen and (max-width: 600px) {
+  ul {flex-direction: column;}
+}
+
+.container1 {
+    text-align: center;
+    margin-left:8%;
+    margin-right: 8%;
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    border-style:groove;
+}
+
+.containerduo {
+    text-align: center;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 1px;
+    border-style:groove;
+    margin-left: 8%;
+    margin-right: 8%;
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 30px;
+    margin-bottom: 10px;
+}
+
+.container3 {
+    text-align: center;
+    margin-left:8%;
+    margin-right: 8%;
+    background-color: rgb(255, 255, 255);
+    padding: 05px;
+    border-radius: 30px;
+    border-style:groove;
+    text-align: center;
+}
+
+.bodybg {
+    background-image: url(/BGbody.png);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    margin-bottom: 8%
+}
